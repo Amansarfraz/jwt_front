@@ -1,0 +1,35 @@
+name: jwt_front
+description: "JWT Flutter App with FastAPI Backend"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+
+  # 🔥 API calling package
+  dio: ^5.9.2
+
+  # 🔐 Token save karne ke liye (optional but recommended)
+  shared_preferences: ^2.2.3
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
